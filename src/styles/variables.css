@@ -1,0 +1,87 @@
+/*
+ * Design tokens taken from the Next Gen Agrivoltaics HTML design.
+ * Every value here appears verbatim in the design source.
+ */
+:root {
+  /* Brand */
+  --color-primary: #7b9540; /* olive: buttons, filled cards, footer */
+  --color-primary-dark: #5e7430; /* active nav text, link hover */
+  --color-primary-text: #6f8a35; /* text inside outlined feature cards */
+  --color-primary-border: #a7b77f; /* outlined feature card border */
+  --color-forest: #1b4a1c; /* lifecycle headings, dark pills */
+  --color-check: #2e8b3e; /* check-circle bullets, green icon dot */
+  --color-icon-blue: #1a8cff;
+  --color-icon-amber: #f5b623;
+  --color-tag: #f9c531; /* yellow eyebrow tags */
+  --color-tag-text: #1f1a05;
+  --color-cream: #e9edc8; /* soft panels */
+
+  /* Surfaces */
+  --color-bg: #f3f8f2; /* page background */
+  --color-surface: #ffffff;
+  --color-white: #ffffff;
+
+  /* Text */
+  --color-text: #1f2328;
+  --color-ink: #14161f;
+  --color-ink-strong: #0f1115;
+  --color-navy: #0f1530;
+  --color-legal: #2a3f6b;
+  --color-body: #3a3f45;
+  --color-body-alt: #4a4f55;
+  --color-muted: #55595e;
+  --color-muted-2: #6a6f75;
+  --color-dark-body: #2c3036;
+  --color-placeholder: #6b6f73;
+  --color-icon-grey: #5f6368;
+
+  /* Lines */
+  --color-divider: #b9bdb7;
+  --color-field-border: #cfd3cd;
+  --color-dash: #8a8f7a;
+
+  /* Type */
+  --font-inter: 'Inter', sans-serif;
+  --font-noto: 'Noto Sans', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-marker: 'Permanent Marker', cursive;
+
+  /* Layout. Desktop (1280px and up) keeps the original 40px gutter. */
+  --container: 1280px;
+  --container-wide: 1360px;
+  --gutter: 16px;
+  --title-min: 30px;
+  --hero-height: clamp(220px, 62vw, 320px);
+  --header-min-height: 68px;
+}
+
+@media (min-width: 480px) {
+  :root {
+    --gutter: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 28px;
+    --title-min: 44px;
+    --hero-height: clamp(320px, 43vw, 620px);
+    --header-min-height: 88px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 36px;
+    --header-min-height: 100px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --gutter: 40px;
+  }
+}
